@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/my-coach-/static/css/main.e6c13ad2.css",
+    "main.js": "/my-coach-/static/js/main.705490fb.js",
+    "static/js/453.6cb379c8.chunk.js": "/my-coach-/static/js/453.6cb379c8.chunk.js",
+    "index.html": "/my-coach-/index.html",
+    "main.e6c13ad2.css.map": "/my-coach-/static/css/main.e6c13ad2.css.map",
+    "main.705490fb.js.map": "/my-coach-/static/js/main.705490fb.js.map",
+    "453.6cb379c8.chunk.js.map": "/my-coach-/static/js/453.6cb379c8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.705490fb.js"
+  ]
+}
